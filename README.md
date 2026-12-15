@@ -1,0 +1,46 @@
+# 你好，我是叶宥宏 👋 Hi, I'm Ye Youhong
+
+**AI 架构工程师 · 资讯管理系在读大学生**
+AI Architecture Engineer · Information Management undergraduate
+
+我在自己的 Windows 主机上自建并运维一整片网站生态 —— 从 FastAPI / Flask 后端、Node 零依赖服务，到本机 LLM 微调（QLoRA）与 AI 语音，全部经 Cloudflare Tunnel 挂在 `zzurvanaes.info` 下公网可达。
+
+I build and operate a self-hosted ecosystem of websites on my own Windows machine — FastAPI/Flask backends, zero-dependency Node services, local LLM fine-tuning (QLoRA) and AI voice — all publicly served under `zzurvanaes.info` via Cloudflare Tunnel.
+
+🏠 **个人主页 / Portfolio: [about.zzurvanaes.info](https://about.zzurvanaes.info)**
+
+## 🚀 作品 / Projects
+
+| 仓库 Repo | 简介 Description | 在线演示 Live |
+|---|---|---|
+| [python-code-hub](https://github.com/yeyh0424/python-code-hub) | Python 代码发布与浏览器内运行（Pyodide）· 1000 段示例 · 180 模块 · 五语 | [zzurvanaes.info](https://zzurvanaes.info) |
+| [polls-platform](https://github.com/yeyh0424/polls-platform) | 问卷 / 测验平台 · 150 题型 · 300 模板 · 十一语（含 RTL）· 自动判分 | [polls.zzurvanaes.info](https://polls.zzurvanaes.info) |
+| [smart-ledger](https://github.com/yeyh0424/smart-ledger) | 智能记账 · 票据 AI 识别 · 月报 / 预算 / 趋势 · Python 标准库零依赖 | [ledger.zzurvanaes.info](https://ledger.zzurvanaes.info) |
+| [zhixing-chat](https://github.com/yeyh0424/zhixing-chat) | 知行聊天 · 本机 Qwen2.5-7B QLoRA 微调 · 偏好问卷融入语气 | [chat.zzurvanaes.info](https://chat.zzurvanaes.info) |
+| [xmas-tree-blessing](https://github.com/yeyh0424/xmas-tree-blessing) | 圣诞树祝福 · 好友免登入挂祝福 · 平安夜时间锁拆信 | [tree.zzurvanaes.info](https://tree.zzurvanaes.info) |
+| [tarot-site](https://github.com/yeyh0424/tarot-site) | 星境塔罗 · 78 牌五语 · 5 牌阵 · 规则引擎 + 本机 AI 解读 | [tarot.zzurvanaes.info](https://tarot.zzurvanaes.info) |
+| [qr-portal](https://github.com/yeyh0424/qr-portal) | 全站二维码入口 · 管理员登入 · Node 零依赖 | [qr.zzurvanaes.info](https://qr.zzurvanaes.info) |
+| [personal-homepage](https://github.com/yeyh0424/personal-homepage) | 个人介绍站 · 科技风单文件页 · 五语 · 技能雷达 | [about.zzurvanaes.info](https://about.zzurvanaes.info) |
+
+> 全部仓库 MIT 开源。更多本机作品（保护伞门户、AIAS 资料库、微信自动回复、MOSS 音色克隆等）将陆续整理开源。
+> All repos are MIT-licensed. More self-hosted projects are being cleaned up for open source.
+
+## 🛠 技术 / Tech
+
+![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003b57?logo=sqlite&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare%20Tunnel-f38020?logo=cloudflare&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows%2011-0078d4?logo=windows&logoColor=white)
+
+- 后端：FastAPI / Flask / Python 标准库零依赖 / Node 原生零依赖
+- AI：Ollama 本机推理、Qwen2.5-7B NF4 QLoRA 微调（WSL2 训练）、视觉票据识别、音色克隆 + Whisper
+- 运维：Cloudflare 命名隧道、守护自愈、开机自启、每日备份、公网巡检
+
+## 📫 联系 / Contact
+
+- 📧 [yeyh0424@qq.com](mailto:yeyh0424@qq.com)
+- 🌐 [about.zzurvanaes.info](https://about.zzurvanaes.info)（含更多社交账号）
