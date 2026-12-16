@@ -19,6 +19,7 @@ I build and operate a self-hosted ecosystem of websites on my own Windows machin
 | [zhixing-chat](https://github.com/yeyh0424/zhixing-chat) | 知行聊天 · 本机 Qwen2.5-7B QLoRA 微调 · 偏好问卷融入语气 | [chat.zzurvanaes.info](https://chat.zzurvanaes.info) |
 | [xmas-tree-blessing](https://github.com/yeyh0424/xmas-tree-blessing) | 圣诞树祝福 · 好友免登入挂祝福 · 平安夜时间锁拆信 | [tree.zzurvanaes.info](https://tree.zzurvanaes.info) |
 | [tarot-site](https://github.com/yeyh0424/tarot-site) | 星境塔罗 · 78 牌五语 · 5 牌阵 · 规则引擎 + 本机 AI 解读 | [tarot.zzurvanaes.info](https://tarot.zzurvanaes.info) |
+| [newyear-site](https://github.com/yeyh0424/newyear-site) | 新年祝福灯墙 · 好友免登入挂祝福 · 2027 跨年零点拆红包 · 三段式烟花 + 1080×1920 海报 | [newyear.zzurvanaes.info](https://newyear.zzurvanaes.info) |
 | [qr-portal](https://github.com/yeyh0424/qr-portal) | 全站二维码入口 · 管理员登入 · Node 零依赖 | [qr.zzurvanaes.info](https://qr.zzurvanaes.info) |
 | [personal-homepage](https://github.com/yeyh0424/personal-homepage) | 个人介绍站 · 科技风单文件页 · 五语 · 技能雷达 | [about.zzurvanaes.info](https://about.zzurvanaes.info) |
 | [umbrella-hive](https://github.com/yeyh0424/umbrella-hive) | UMBRELLA HIVE · Node 24 内置 SQLite 零依赖 · 注册审核 + 六级权限（粉丝创作） | [umbrella.zzurvanaes.info](https://umbrella.zzurvanaes.info)（访问码） |
@@ -27,8 +28,8 @@ I build and operate a self-hosted ecosystem of websites on my own Windows machin
 | [wechat-auto-reply](https://github.com/yeyh0424/wechat-auto-reply) | 微信自动回覆 · 只读资料库背景侦测 + UIA 实际回覆才弹窗 · 选配本机 AI | 本机工具 |
 | [moss-voice-service](https://github.com/yeyh0424/moss-voice-service) | MOSS 音色 TTS · CosyVoice2 零样本克隆 · FastAPI GPU 常驻 · 仅本机 | 本机服务 |
 
-> 13 个作品仓库全部 MIT 开源（8 个公网站 + 个人主页 + 第二批 5 项）。
-> All 13 project repos are MIT-licensed.
+> 14 个作品仓库全部 MIT 开源（9 个公网站 + 个人主页 + 第二批 5 项）。
+> All 14 project repos are MIT-licensed.
 
 ## 🛠 技术 / Tech
 
