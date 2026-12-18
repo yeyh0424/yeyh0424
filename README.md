@@ -21,7 +21,7 @@ I build and operate a self-hosted ecosystem of websites on my own Windows machin
 | [tarot-site](https://github.com/yeyh0424/tarot-site) | 星境塔罗 · 78 牌五语 · 5 牌阵 · 规则引擎 + 本机 AI 解读 | [tarot.zzurvanaes.info](https://tarot.zzurvanaes.info) |
 | [newyear-site](https://github.com/yeyh0424/newyear-site) | 新年祝福灯墙 · 好友免登入挂祝福 · 2027 跨年零点拆红包 · 三段式烟花 + 1080×1920 海报 | [newyear.zzurvanaes.info](https://newyear.zzurvanaes.info) |
 | [snake-evolution](https://github.com/yeyh0424/snake-evolution) | 贪吃蛇进化版 · 单文件 Canvas · 三档地图 / 迷雾 / 回溯 / 基因突变 / 蛇币商店 · 45 成就 | [snake.zzurvanaes.info](https://snake.zzurvanaes.info) |
-| [mbti-personality-test](https://github.com/yeyh0424/mbti-personality-test) | MBTI 人格测试 · 单文件零依赖 · 90 题五维度中英双语 · 16 型 × A/T 详解 / 分享卡 / 历史漂移 | [mbti.zzurvanaes.info](https://mbti.zzurvanaes.info) |
+| [mbti-personality-test](https://github.com/yeyh0424/mbti-personality-test) | MBTI 人格测试 · 多题库 28/48/60/90 · 中英双语 · 可选帐号云同步 + 本机 AI 解读 · 16 型详解 / 分享卡 / 历史漂移 | [mbti.zzurvanaes.info](https://mbti.zzurvanaes.info) |
 | [qr-portal](https://github.com/yeyh0424/qr-portal) | 全站二维码入口 · 管理员登入 · Node 零依赖 | [qr.zzurvanaes.info](https://qr.zzurvanaes.info) |
 | [personal-homepage](https://github.com/yeyh0424/personal-homepage) | 个人介绍站 · 科技风单文件页 · 五语 · 技能雷达 | [about.zzurvanaes.info](https://about.zzurvanaes.info) |
 | [umbrella-hive](https://github.com/yeyh0424/umbrella-hive) | UMBRELLA HIVE · Node 24 内置 SQLite 零依赖 · 注册审核 + 六级权限（粉丝创作） | [umbrella.zzurvanaes.info](https://umbrella.zzurvanaes.info)（访问码） |
