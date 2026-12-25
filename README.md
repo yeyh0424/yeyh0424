@@ -22,6 +22,7 @@ I build and operate a self-hosted ecosystem of websites on my own Windows machin
 | [newyear-site](https://github.com/yeyh0424/newyear-site) | 新年祝福灯墙 · 好友免登入挂祝福 · 2027 跨年零点拆红包 · 三段式烟花 + 1080×1920 海报 | [newyear.zzurvanaes.info](https://newyear.zzurvanaes.info) |
 | [snake-evolution](https://github.com/yeyh0424/snake-evolution) | 贪吃蛇进化版 · 单文件 Canvas · 三档地图 / 迷雾 / 回溯 / 基因突变 / 蛇币商店 · 45 成就 | [snake.zzurvanaes.info](https://snake.zzurvanaes.info) |
 | [mbti-personality-test](https://github.com/yeyh0424/mbti-personality-test) | MBTI 人格测试 · 多题库 28/48/60/90 · 中英双语 · 可选帐号云同步 + 本机 AI 解读 · 16 型详解 / 分享卡 / 历史漂移 | [mbti.zzurvanaes.info](https://mbti.zzurvanaes.info) |
+| [digital-life](https://github.com/yeyh0424/digital-life) | 数字生命「小暖」· 单文件暖光粒子水母 · 双搏心跳 / 情绪 / 四阶段成长 / 五级羁绊 · 喂食抚摸对话编年史 · 能量下限永不死亡 | [life.zzurvanaes.info](https://life.zzurvanaes.info) |
 | [qr-portal](https://github.com/yeyh0424/qr-portal) | 全站二维码入口 · 管理员登入 · Node 零依赖 | [qr.zzurvanaes.info](https://qr.zzurvanaes.info) |
 | [personal-homepage](https://github.com/yeyh0424/personal-homepage) | 个人介绍站 · 科技风单文件页 · 五语 · 技能雷达 | [about.zzurvanaes.info](https://about.zzurvanaes.info) |
 | [umbrella-hive](https://github.com/yeyh0424/umbrella-hive) | UMBRELLA HIVE · Node 24 内置 SQLite 零依赖 · 注册审核 + 六级权限（粉丝创作） | [umbrella.zzurvanaes.info](https://umbrella.zzurvanaes.info)（访问码） |
@@ -30,8 +31,8 @@ I build and operate a self-hosted ecosystem of websites on my own Windows machin
 | [wechat-auto-reply](https://github.com/yeyh0424/wechat-auto-reply) | 微信自动回覆 · 只读资料库背景侦测 + UIA 实际回覆才弹窗 · 选配本机 AI | 本机工具 |
 | [moss-voice-service](https://github.com/yeyh0424/moss-voice-service) | MOSS 音色 TTS · CosyVoice2 零样本克隆 · FastAPI GPU 常驻 · 仅本机 | 本机服务 |
 
-> 16 个作品仓库全部 MIT 开源（11 个公开站点含个人主页 + 3 个访问码站点 + 2 个本机工具/服务）。
-> All 16 project repos are MIT-licensed (11 public sites incl. portfolio, 3 gated sites, 2 local tools).
+> 17 个作品仓库全部 MIT 开源（12 个公开站点含个人主页 + 3 个访问码站点 + 2 个本机工具/服务）。
+> All 17 project repos are MIT-licensed (12 public sites incl. portfolio, 3 gated sites, 2 local tools).
 
 ## 🛠 技术 / Tech
 
